@@ -4534,5 +4534,40 @@
     "event_type": "hours",
     "xp_amount": 45,
     "message": "Logged 1.5h of study"
+  },
+  {
+    "id": 833,
+    "event_date": "2026-11-29 03:50:11",
+    "event_type": "checkin",
+    "xp_amount": 25,
+    "message": "Daily check-in — Manish showed up!"
+  },
+  {
+    "id": 834,
+    "event_date": "2026-11-29 03:50:11",
+    "event_type": "streak",
+    "xp_amount": 40,
+    "message": "5-day study streak bonus"
+  },
+  {
+    "id": 835,
+    "event_date": "2026-11-30 01:41:21",
+    "event_type": "checkin",
+    "xp_amount": 25,
+    "message": "Daily check-in — Manish showed up!"
+  },
+  {
+    "id": 836,
+    "event_date": "2026-11-30 03:57:42",
+    "event_type": "hours",
+    "xp_amount": 60,
+    "message": "Logged 2.0h of study"
+  },
+  {
+    "id": 837,
+    "event_date": "2026-11-30 03:57:42",
+    "event_type": "hours",
+    "xp_amount": 60,
+    "message": "Logged 2.0h of study"
   }
 ]
