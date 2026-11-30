@@ -4569,5 +4569,19 @@
     "event_type": "hours",
     "xp_amount": 60,
     "message": "Logged 2.0h of study"
+  },
+  {
+    "id": 838,
+    "event_date": "2026-11-30 12:54:42",
+    "event_type": "hours",
+    "xp_amount": 157,
+    "message": "Logged 5.25h of study"
+  },
+  {
+    "id": 839,
+    "event_date": "2026-11-30 12:54:42",
+    "event_type": "hours",
+    "xp_amount": 157,
+    "message": "Logged 5.25h of study"
   }
 ]
